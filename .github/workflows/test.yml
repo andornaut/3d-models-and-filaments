@@ -49,7 +49,7 @@ jobs:
           set -euo pipefail
           checkout=${PWD}
           source tests/container/stock
-          MARKDOWN_IMAGE=node:24.22.2
+          MARKDOWN_IMAGE=node:24.23.0
           SHELLCHECK_IMAGE=koalaman/shellcheck:v0.11.0
           stock_begin "${checkout}"
           markdown_image=
