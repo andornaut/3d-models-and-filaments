@@ -1,5 +1,5 @@
 MARKDOWN_IMAGE := node:24.24.0
-SHELLCHECK_IMAGE := koalaman/shellcheck:v0.11.0
+SHELLCHECK_IMAGE := koalaman/shellcheck:v0.12.0
 
 export MARKDOWN_IMAGE SHELLCHECK_IMAGE
 
