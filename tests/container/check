@@ -20,6 +20,7 @@ STOCK_NETWORK=bridge stock_run "${markdown_image}" -- sh -ec '
     mkdir -p /scratch/markdown
     cp tests/container/package.json tests/container/package-lock.json /scratch/markdown/
     npm ci --prefix /scratch/markdown --ignore-scripts --no-audit --no-fund --maxsockets=1
+    /scratch/markdown/node_modules/.bin/prettier --check .
     /scratch/markdown/node_modules/.bin/markdownlint-cli2
     bash -n tests/container/check
     bash -n tests/container/stock
